@@ -162,6 +162,7 @@ Alliance Ngoy Muya
 - [Lokesh Khodke](https://github.com/Lokesh0652H)
 - [Christian](https://github.com/ch-block-314) - Hi, this is my first contribution!
 - [Ezekiel Matthew Abana](https://github.com/devFiend)
+- New contribution
 - [LongTengxu](https://github.com/LongTengxu) - Hello!!
 - [Louis](https://github.com/a22186612-beep) - Hi!!
 - [evan-Lin](https://github.com/Evan-lin2005) - My first contribution!
